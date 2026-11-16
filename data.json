@@ -348,7 +348,7 @@
     "tierPosition": 10,
     "reviewDate": "2026-10-16",
     "purchaseLink": "https://www.seeedstudio.com/reComputer-RK3576-20-p-6816.html",
-    "type": "DevBoard",
+    "type": "SBC",
     "vendor": "Seeed Studio"
   },
   {
@@ -361,5 +361,27 @@
     "purchaseLink": "https://aimorelogy.com/en/products/ovis/ovis-camera-module",
     "type": "eSBC",
     "vendor": "Aimorelogy"
+  },
+  {
+    "name": "Espressif ESP32-S31 Korvo-1",
+    "videoUrl": "https://www.youtube.com/watch?v=cidYjRl08oY",
+    "imagePath": "/img/espressif-korvo1.png",
+    "tier": "S",
+    "tierPosition": 11,
+    "reviewDate": "2026-09-21",
+    "purchaseLink": "https://www.digikey.com.au/en/products/detail/espressif-systems/ESP32-S31-KORVO-1/29821764",
+    "type": "DevBoard",
+    "vendor": "Espressif"
+  },
+  {
+    "name": "Espressif ESP Mosaico",
+    "videoUrl": "https://youtu.be/ZNQKE2a_B2I",
+    "imagePath": "/img/espressif-mosaico.png",
+    "tier": "S",
+    "tierPosition": 11,
+    "reviewDate": "2026-11-16",
+    "purchaseLink": "https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP-Mosaico-EN",
+    "type": "eSBC",
+    "vendor": "Espressif"
   }
 ]
