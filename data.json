@@ -383,5 +383,16 @@
     "purchaseLink": "https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP-Mosaico-EN",
     "type": "eSBC",
     "vendor": "Espressif"
+  },
+  {
+    "name": "Orange Pi 6 Plus",
+    "videoUrl": "https://youtu.be/uqdloH7zwH0",
+    "imagePath": "/img/orangepi-6plus.png",
+    "tier": "S",
+    "tierPosition": 12,
+    "reviewDate": "2026-12-26",
+    "purchaseLink": "https://geni.us/6GRLEqX",
+    "type": "SBC",
+    "vendor": "Orange Pi"
   }
 ]
